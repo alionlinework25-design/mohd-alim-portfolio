@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dashboard — Mohd Alim</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <aside class="side">
+    <div class="side-brand">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <div><b>dashboard</b><small id="connState">offline</small></div>
+    </div>
+    <nav class="side-nav" id="sideNav"></nav>
+    <div class="side-foot">
+      <a href="../" target="_blank" rel="noopener">open live site ↗</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <h1 id="viewTitle">Overview</h1>
+      <span class="dirty" id="dirtyBadge" hidden>unsaved changes</span>
+      <div class="top-actions">
+        <button class="btn btn-ghost" id="previewBtn">preview</button>
+        <button class="btn btn-primary" id="publishBtn">publish</button>
+      </div>
+    </header>
+    <div class="workspace">
+      <section class="editor" id="editor"></section>
+      <section class="preview" id="preview" hidden>
+        <div class="preview-bar">
+          <div class="seg" id="deviceSeg">
+            <button data-w="100%" class="on">desktop</button>
+            <button data-w="390px">mobile</button>
+          </div>
+          <button class="icon-btn" id="reloadPreview" title="Reload preview">↻</button>
+          <button class="icon-btn" id="closePreview" title="Close preview">✕</button>
+        </div>
+        <div class="frame-wrap"><iframe id="frame" title="Site preview"></iframe></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

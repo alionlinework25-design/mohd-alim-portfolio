@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohd Alim — Graphic &amp; UI Designer</title>
+  <meta name="description" content="Graphic & UI Designer with 7+ years in e-commerce and digital design.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohd Alim — Graphic & UI Designer">
+  <meta property="og:description" content="Website UI, Shopify, product creatives, motion and generative AI.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-word">mohd alim</div>
+    <div class="loader-num">0</div>
+  </div>
+
+  <!-- cursor -->
+  <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- nav -->
+  <header class="nav">
+    <a href="#top" class="nav-logo" aria-label="Back to top"><img src="assets/img/logo.svg" alt="" width="40" height="40"></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#work" data-scramble>work</a>
+      <a href="#projects" data-scramble>projects</a>
+      <a href="#reels" data-scramble>reels</a>
+      <a href="#skills" data-scramble>skills</a>
+      <a href="#contact" data-scramble>contact</a>
+    </nav>
+    <a id="navResume" class="btn btn-ghost btn-sm" href="assets/Mohd_Alim_Resume.pdf" download data-magnetic>resume <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <canvas class="hero-cinema" id="heroCinema" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <p class="eyebrow hero-fade" id="heroEyebrow"></p>
+        <h1 class="hero-title" id="heroTitle"></h1>
+        <p class="hero-sub hero-fade" id="heroSub"></p>
+        <div class="hero-cta hero-fade">
+          <a href="#projects" class="btn btn-primary" data-magnetic>see the work</a>
+          <a id="heroResume" href="assets/Mohd_Alim_Resume.pdf" download class="btn btn-ghost" data-magnetic>download resume</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="card-stack" id="cardStack"></div>
+      </div>
+      <div class="scroll-cue hero-fade" aria-hidden="true"><span></span>scroll</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Brands worked with">
+      <div class="marquee-track" id="marquee"></div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto" id="manifesto">
+      <p class="eyebrow">the approach</p>
+      <p class="manifesto-text" id="manifestoText"></p>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" id="stats"></section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience" id="work">
+      <div class="exp-head">
+        <p class="eyebrow">the journey</p>
+        <h2 class="sec-title">seven years,<br><em>four</em> brands.</h2>
+      </div>
+      <div class="exp-track" id="expTrack"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+      <div class="projects-inner">
+        <div class="projects-side">
+          <p class="eyebrow">independent projects</p>
+          <h2 class="sec-title">built on<br><em>the side.</em></h2>
+          <ol class="projects-index" id="projectsIndex"></ol>
+        </div>
+        <div class="projects-stage">
+          <div class="project-stack" id="projectStack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REELS -->
+    <section class="reels" id="reels">
+      <div class="reels-head">
+        <p class="eyebrow">in motion</p>
+        <h2 class="sec-title">made to stop<br>the <em>thumb.</em></h2>
+      </div>
+      <div class="reel-stage">
+        <div class="reel-fan" id="reelFan"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+      <div class="skills-head">
+        <p class="eyebrow">the craft</p>
+        <h2 class="sec-title">what I bring<br>to the <em>table.</em></h2>
+      </div>
+      <ul class="skill-list" id="skillList"></ul>
+    </section>
+
+    <!-- AI -->
+    <section class="ai" id="ai">
+      <div class="ai-copy">
+        <p class="eyebrow">the ai arsenal</p>
+        <h2 class="sec-title">faster,<br><em>not</em> sloppier.</h2>
+        <ul class="ai-skills" id="aiSkills"></ul>
+      </div>
+      <div class="orbit" id="orbit" aria-label="AI tools"></div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="tools" aria-label="Design tools">
+      <p class="eyebrow center">the toolkit</p>
+      <div class="tool-row" id="toolRow"></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="edu" id="education">
+      <div class="edu-head">
+        <p class="eyebrow">foundations</p>
+        <h2 class="sec-title">learning,<br><em>always.</em></h2>
+      </div>
+      <div class="edu-list" id="eduList"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <p class="eyebrow center" id="availability"></p>
+      <h2 class="contact-title" id="contactTitle"></h2>
+      <p class="contact-sub" id="contactSub"></p>
+      <a class="btn btn-primary btn-lg" id="contactEmail" href="#" data-magnetic data-cursor="say hi"></a>
+      <div class="contact-links" id="contactLinks"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footerName"></span>
+    <span>designed &amp; built by hand · <span id="year"></span></span>
+    <a href="#top" data-scramble>back to top ↑</a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/cinema.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

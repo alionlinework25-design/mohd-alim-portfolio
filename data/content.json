@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "Mohd Alim — Graphic & UI Designer",
+    "description": "Graphic & UI Designer with 7+ years in e-commerce and digital design. Website UI, Shopify, product creatives, motion and generative AI.",
+    "url": "https://mohdalim.netlify.app"
+  },
+  "profile": {
+    "firstName": "Mohd",
+    "lastName": "Alim",
+    "role": "Graphic & UI Designer",
+    "since": "2017",
+    "location": "Gurugram, Haryana, India",
+    "email": "sheikhali01a@gmail.com",
+    "phone": "+91 95991 26625",
+    "behance": "https://www.behance.net/mohdalim5",
+    "resume": "assets/Mohd_Alim_Resume.pdf",
+    "availability": "Open to senior design roles"
+  },
+  "hero": {
+    "eyebrow": "Graphic & UI Designer · 7+ years",
+    "lines": ["design that", "earns", "its place."],
+    "sub": "I design websites, product creatives and campaigns for e-commerce brands, and use generative AI to ship them faster without losing the craft."
+  },
+  "marquee": ["Monte Carlo", "Blinkit", "Myntra", "Studio Online", "Reverse Style", "VP Industries", "AB Vision Control", "Shalz Fashion"],
+  "manifesto": "Good design is rarely loud. It is the banner that sells without shouting, the product page that feels obvious, the reel that stops the thumb. For seven years I have made that kind of work for brands that move fast, and I still sweat the last pixel.",
+  "stats": [
+    { "value": 7, "suffix": "+", "label": "years designing for e-commerce" },
+    { "value": 4, "suffix": "", "label": "brands in-house, from agency to retail" },
+    { "value": 4, "suffix": "", "label": "independent website & brand projects" },
+    { "value": 7, "suffix": "", "label": "AI tools in the daily workflow" }
+  ],
+  "experience": [
+    {
+      "role": "Asst. Manager – Graphic & UI Design",
+      "company": "Monte Carlo Fashions Ltd.",
+      "location": "Gurugram",
+      "start": "2023",
+      "end": "Present",
+      "points": [
+        "Design and maintain the brand's Shopify website: page layouts, banners, landing pages and UI improvements.",
+        "Lead product creatives, campaign visuals, reels and ad creatives for web and social.",
+        "Built AI-assisted workflows for image, video and copy to speed up production."
+      ]
+    },
+    {
+      "role": "Executive – Product Catalog Design",
+      "company": "Blinkit Commerce Pvt. Ltd.",
+      "location": "Gurugram",
+      "start": "2021",
+      "end": "2023",
+      "points": [
+        "Created and edited product catalogue imagery for a fast-moving quick-commerce app.",
+        "Kept visuals consistent across categories in line with brand guidelines."
+      ]
+    },
+    {
+      "role": "Executive – Product Catalog Design",
+      "company": "Myntra Designs Pvt. Ltd.",
+      "location": "Gurugram",
+      "start": "2019",
+      "end": "2021",
+      "points": [
+        "Produced fashion product listings and catalogue creatives at high volume.",
+        "Worked with catalogue and category teams on image quality and presentation."
+      ]
+    },
+    {
+      "role": "Graphic Designer",
+      "company": "Studio Online (Creative Agency)",
+      "location": "New Delhi",
+      "start": "2017",
+      "end": "2019",
+      "points": [
+        "Designed social media posts, print collateral and brand assets for agency clients."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Reverse Style",
+      "type": "Shopify Fashion E-commerce Platform",
+      "url": "https://www.reversestyle.store",
+      "dates": "Nov 2025 – Present",
+      "color": "#2a2440",
+      "tags": ["Shopify", "Web Design", "Product Listings", "Visual Content"]
+    },
+    {
+      "name": "AB Vision Control",
+      "type": "Corporate Website UI/UX",
+      "url": "https://www.ab-visioncontrol.com/",
+      "dates": "Jan 2026",
+      "color": "#14323a",
+      "tags": ["UI/UX", "Industrial", "Responsive Web"]
+    },
+    {
+      "name": "VP Industries",
+      "type": "Brand Identity & Digital Creatives",
+      "url": "https://www.vp-industries.com/",
+      "dates": "Jan 2025 – Present",
+      "color": "#3a2a1a",
+      "tags": ["Branding", "Product Marketing", "Digital Assets"]
+    },
+    {
+      "name": "Shalz Fashion",
+      "type": "E-commerce Website Graphics",
+      "url": "https://shalzfashion.com",
+      "dates": "Jan – Mar 2020",
+      "color": "#3a1622",
+      "tags": ["Banners", "Sliders", "Category Icons"]
+    }
+  ],
+  "reels": [
+    { "title": "AI Footwear Film", "brand": "Monte Carlo", "src": "assets/video/ai-footwear.mp4", "poster": "assets/video/ai-footwear.jpg" },
+    { "title": "Footwear Ad", "brand": "Monte Carlo", "src": "assets/video/footwear-ad.mp4", "poster": "assets/video/footwear-ad.jpg" },
+    { "title": "Raksha Bandhan", "brand": "Monte Carlo", "src": "assets/video/rakhi.mp4", "poster": "assets/video/rakhi.jpg" },
+    { "title": "Menswear Edit", "brand": "Campaign film", "src": "assets/video/menswear.mp4", "poster": "assets/video/menswear.jpg" },
+    { "title": "Coming Soon Teaser", "brand": "Reverse Style", "src": "assets/video/reverse-teaser.mp4", "poster": "assets/video/reverse-teaser.jpg" }
+  ],
+  "skills": [
+    "UI & Website Design",
+    "User Experience (UX)",
+    "Shopify Store Design",
+    "Product & Catalog Creatives",
+    "Reels & Ad Creatives",
+    "Video Editing & Motion",
+    "Business Presentations"
+  ],
+  "aiSkills": [
+    "AI Image Generation & Editing",
+    "AI Video Generation",
+    "Prompt Writing",
+    "AI Copywriting",
+    "AI-Assisted Concepting"
+  ],
+  "tools": {
+    "design": ["Figma", "Photoshop", "Illustrator", "After Effects", "Canva", "Shopify", "MS Office"],
+    "ai": ["ChatGPT", "Claude", "Adobe Firefly", "Gemini", "Higgsfield", "Kling", "Runway ML"]
+  },
+  "education": [
+    { "title": "B.Sc. (Physics, Chemistry, Maths)", "place": "Dr. Ram Manohar Lohia Avadh University, Ayodhya", "year": "2012 – 2015" },
+    { "title": "Advance Diploma in Computer (ADIC)", "place": "SBM Computer Institute, Delhi", "year": "2015" }
+  ],
+  "certifications": [
+    { "title": "Foundations of User Experience (UX) Design", "issuer": "Google · Coursera" }
+  ],
+  "contact": {
+    "lines": ["let's make", "something worth", "noticing."],
+    "sub": "Hiring for a design role, or need a website or campaign built? My inbox is open."
+  }
+}
