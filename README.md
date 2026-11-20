@@ -75,6 +75,12 @@ ffmpeg -ss 1.5 -i "my-reel.mp4" -frames:v 1 -vf "scale=540:960:force_original_as
 
 Commit both files, then add the reel in the dashboard under **Reels** (title, brand, `assets/video/my-reel.mp4`, `assets/video/my-reel.jpg`).
 
+## The portfolio gallery
+
+Pieces live in `assets/work/<category>/` (`statics`, `ui`, `aplus`, `ai`, `motion`). Each one has a small `-t.webp` thumbnail for the grid and a larger file that only loads when a visitor opens it, so the page stays light. The list itself is `work` in `data/content.json`, editable in the dashboard under **Portfolio items**; tabs are under **Portfolio categories**.
+
+To add a piece: export a WebP thumbnail (about 760px wide) plus a full-size WebP (max 2000px), or a short MP4 like the reels above, commit them into the right folder, then add the item in the dashboard. Keep every file well under GitHub's 100 MB limit (current biggest is about 1.2 MB).
+
 ## Customising the look
 
 - Colours and fonts: the `:root` block at the top of `assets/css/style.css`.

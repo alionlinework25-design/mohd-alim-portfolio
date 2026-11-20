@@ -135,6 +135,9 @@
       new IntersectionObserver(([e]) => vids.forEach(v => e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: 0.15 }).observe($('#reels'));
     }
 
+    // portfolio gallery (assets/js/gallery.js)
+    window.Gallery && window.Gallery.render(c);
+
     // skills
     $('#skillList').innerHTML = (c.skills || []).map((s, i) => `<li data-reveal><small>${String(i + 1).padStart(2, '0')}</small>${esc(s)}</li>`).join('');
 

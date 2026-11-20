@@ -42,6 +42,14 @@
     { key: 'reels', label: 'Reels', kind: 'list', hint: 'Vertical videos shown in phone frames. Put the .mp4 (and a .jpg poster) in assets/video/ in the repo, then enter the paths. Keep each clip short (~12s, under 2 MB).', title: i => `${i.title || 'Reel'} — ${i.brand || ''}`, fields: [
       ['title', 'Title'], ['brand', 'Brand / client'], ['src', 'Video path (e.g. assets/video/clip.mp4)'], ['poster', 'Poster image path (.jpg)']
     ] },
+    { key: 'workCategories', label: 'Portfolio categories', kind: 'list', hint: 'Filter tabs above the portfolio grid. The id must match the "Category id" used by items.', title: i => `${i.label || 'Category'} (${i.id || 'id'})`, fields: [
+      ['id', 'Category id (e.g. statics)'], ['label', 'Tab label']
+    ] },
+    { key: 'work', label: 'Portfolio items', kind: 'list', hint: 'Every piece in the portfolio grid, in display order. Kind: image, page (long website page that scrolls) or video. Add files to assets/work/<category>/ in the repo first. Thumbnails ~760px wide WebP; videos ~10s MP4 under 1.5 MB.', title: i => `[${i.cat || '?'}] ${i.title || 'Item'}`, fields: [
+      ['cat', 'Category id'], ['title', 'Title'], ['note', 'Short note'], ['kind', 'Kind: image / page / video'],
+      ['thumb', 'Thumbnail path (.webp)'], ['full', 'Full image path (image/page)'], ['src', 'Video path (.mp4, video only)'],
+      ['frame', 'Page frame: mobile (leave blank for desktop)'], ['w', 'Thumb width (px)', 'number'], ['h', 'Thumb height (px)', 'number']
+    ] },
     { key: 'skills', label: 'Skills', kind: 'lines', hint: 'One skill per row.' },
     { key: 'aiSkills', label: 'AI skills', kind: 'lines', hint: 'One per row. Shown beside the AI orbit.' },
     { key: 'tools', label: 'Tools', kind: 'object', hint: 'Design tools scroll in a strip; AI tools orbit.', fields: [

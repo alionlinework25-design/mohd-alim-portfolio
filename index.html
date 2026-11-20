@@ -34,6 +34,7 @@
     <nav class="nav-links" aria-label="Sections">
       <a href="#work" data-scramble>work</a>
       <a href="#projects" data-scramble>projects</a>
+      <a href="#portfolio" data-scramble>portfolio</a>
       <a href="#reels" data-scramble>reels</a>
       <a href="#skills" data-scramble>skills</a>
       <a href="#contact" data-scramble>contact</a>
@@ -108,6 +109,20 @@
       </div>
     </section>
 
+    <!-- PORTFOLIO GALLERY -->
+    <section class="work" id="portfolio">
+      <div class="work-head">
+        <p class="eyebrow">the archive</p>
+        <h2 class="sec-title">the work,<br><em>up close.</em></h2>
+      </div>
+      <div class="work-filters" id="workFilters" role="tablist" aria-label="Filter work"></div>
+      <div class="work-grid" id="workGrid"></div>
+      <div class="work-foot">
+        <span class="work-count" id="workCount"></span>
+        <button class="btn btn-ghost" id="workMore" data-magnetic>show more</button>
+      </div>
+    </section>
+
     <!-- SKILLS -->
     <section class="skills" id="skills">
       <div class="skills-head">
@@ -152,6 +167,19 @@
     </section>
   </main>
 
+  <!-- lightbox (portfolio viewer) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Work viewer" hidden>
+    <div class="lb-stage"></div>
+    <div class="lb-meta">
+      <span class="lb-count"></span>
+      <b class="lb-title"></b>
+      <span class="lb-note"></span>
+    </div>
+    <button class="lb-btn lb-close" aria-label="Close">✕</button>
+    <button class="lb-btn lb-prev" aria-label="Previous">←</button>
+    <button class="lb-btn lb-next" aria-label="Next">→</button>
+  </div>
+
   <footer class="footer">
     <span id="footerName"></span>
     <span>designed &amp; built by hand · <span id="year"></span></span>
@@ -162,6 +190,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="assets/js/cinema.js"></script>
+  <script src="assets/js/gallery.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>

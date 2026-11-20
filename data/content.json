@@ -18,16 +18,45 @@
   },
   "hero": {
     "eyebrow": "Graphic & UI Designer · 7+ years",
-    "lines": ["design that", "earns", "its place."],
+    "lines": [
+      "design that",
+      "earns",
+      "its place."
+    ],
     "sub": "I design websites, product creatives and campaigns for e-commerce brands, and use generative AI to ship them faster without losing the craft."
   },
-  "marquee": ["Monte Carlo", "Blinkit", "Myntra", "Studio Online", "Reverse Style", "VP Industries", "AB Vision Control", "Shalz Fashion"],
+  "marquee": [
+    "Monte Carlo",
+    "Blinkit",
+    "Myntra",
+    "Studio Online",
+    "Reverse Style",
+    "VP Industries",
+    "AB Vision Control",
+    "Shalz Fashion"
+  ],
   "manifesto": "Good design is rarely loud. It is the banner that sells without shouting, the product page that feels obvious, the reel that stops the thumb. For seven years I have made that kind of work for brands that move fast, and I still sweat the last pixel.",
   "stats": [
-    { "value": 7, "suffix": "+", "label": "years designing for e-commerce" },
-    { "value": 4, "suffix": "", "label": "brands in-house, from agency to retail" },
-    { "value": 4, "suffix": "", "label": "independent website & brand projects" },
-    { "value": 7, "suffix": "", "label": "AI tools in the daily workflow" }
+    {
+      "value": 7,
+      "suffix": "+",
+      "label": "years designing for e-commerce"
+    },
+    {
+      "value": 4,
+      "suffix": "",
+      "label": "brands in-house, from agency to retail"
+    },
+    {
+      "value": 4,
+      "suffix": "",
+      "label": "independent website & brand projects"
+    },
+    {
+      "value": 7,
+      "suffix": "",
+      "label": "AI tools in the daily workflow"
+    }
   ],
   "experience": [
     {
@@ -82,7 +111,12 @@
       "url": "https://www.reversestyle.store",
       "dates": "Nov 2025 – Present",
       "color": "#2a2440",
-      "tags": ["Shopify", "Web Design", "Product Listings", "Visual Content"]
+      "tags": [
+        "Shopify",
+        "Web Design",
+        "Product Listings",
+        "Visual Content"
+      ]
     },
     {
       "name": "AB Vision Control",
@@ -90,7 +124,11 @@
       "url": "https://www.ab-visioncontrol.com/",
       "dates": "Jan 2026",
       "color": "#14323a",
-      "tags": ["UI/UX", "Industrial", "Responsive Web"]
+      "tags": [
+        "UI/UX",
+        "Industrial",
+        "Responsive Web"
+      ]
     },
     {
       "name": "VP Industries",
@@ -98,7 +136,11 @@
       "url": "https://www.vp-industries.com/",
       "dates": "Jan 2025 – Present",
       "color": "#3a2a1a",
-      "tags": ["Branding", "Product Marketing", "Digital Assets"]
+      "tags": [
+        "Branding",
+        "Product Marketing",
+        "Digital Assets"
+      ]
     },
     {
       "name": "Shalz Fashion",
@@ -106,15 +148,44 @@
       "url": "https://shalzfashion.com",
       "dates": "Jan – Mar 2020",
       "color": "#3a1622",
-      "tags": ["Banners", "Sliders", "Category Icons"]
+      "tags": [
+        "Banners",
+        "Sliders",
+        "Category Icons"
+      ]
     }
   ],
   "reels": [
-    { "title": "AI Footwear Film", "brand": "Monte Carlo", "src": "assets/video/ai-footwear.mp4", "poster": "assets/video/ai-footwear.jpg" },
-    { "title": "Footwear Ad", "brand": "Monte Carlo", "src": "assets/video/footwear-ad.mp4", "poster": "assets/video/footwear-ad.jpg" },
-    { "title": "Raksha Bandhan", "brand": "Monte Carlo", "src": "assets/video/rakhi.mp4", "poster": "assets/video/rakhi.jpg" },
-    { "title": "Menswear Edit", "brand": "Campaign film", "src": "assets/video/menswear.mp4", "poster": "assets/video/menswear.jpg" },
-    { "title": "Coming Soon Teaser", "brand": "Reverse Style", "src": "assets/video/reverse-teaser.mp4", "poster": "assets/video/reverse-teaser.jpg" }
+    {
+      "title": "AI Footwear Film",
+      "brand": "Monte Carlo",
+      "src": "assets/video/ai-footwear.mp4",
+      "poster": "assets/video/ai-footwear.jpg"
+    },
+    {
+      "title": "Footwear Ad",
+      "brand": "Monte Carlo",
+      "src": "assets/video/footwear-ad.mp4",
+      "poster": "assets/video/footwear-ad.jpg"
+    },
+    {
+      "title": "Raksha Bandhan",
+      "brand": "Monte Carlo",
+      "src": "assets/video/rakhi.mp4",
+      "poster": "assets/video/rakhi.jpg"
+    },
+    {
+      "title": "Menswear Edit",
+      "brand": "Campaign film",
+      "src": "assets/video/menswear.mp4",
+      "poster": "assets/video/menswear.jpg"
+    },
+    {
+      "title": "Coming Soon Teaser",
+      "brand": "Reverse Style",
+      "src": "assets/video/reverse-teaser.mp4",
+      "poster": "assets/video/reverse-teaser.jpg"
+    }
   ],
   "skills": [
     "UI & Website Design",
@@ -133,18 +204,988 @@
     "AI-Assisted Concepting"
   ],
   "tools": {
-    "design": ["Figma", "Photoshop", "Illustrator", "After Effects", "Canva", "Shopify", "MS Office"],
-    "ai": ["ChatGPT", "Claude", "Adobe Firefly", "Gemini", "Higgsfield", "Kling", "Runway ML"]
+    "design": [
+      "Figma",
+      "Photoshop",
+      "Illustrator",
+      "After Effects",
+      "Canva",
+      "Shopify",
+      "MS Office"
+    ],
+    "ai": [
+      "ChatGPT",
+      "Claude",
+      "Adobe Firefly",
+      "Gemini",
+      "Higgsfield",
+      "Kling",
+      "Runway ML"
+    ]
   },
   "education": [
-    { "title": "B.Sc. (Physics, Chemistry, Maths)", "place": "Dr. Ram Manohar Lohia Avadh University, Ayodhya", "year": "2012 – 2015" },
-    { "title": "Advance Diploma in Computer (ADIC)", "place": "SBM Computer Institute, Delhi", "year": "2015" }
+    {
+      "title": "B.Sc. (Physics, Chemistry, Maths)",
+      "place": "Dr. Ram Manohar Lohia Avadh University, Ayodhya",
+      "year": "2012 – 2015"
+    },
+    {
+      "title": "Advance Diploma in Computer (ADIC)",
+      "place": "SBM Computer Institute, Delhi",
+      "year": "2015"
+    }
   ],
   "certifications": [
-    { "title": "Foundations of User Experience (UX) Design", "issuer": "Google · Coursera" }
+    {
+      "title": "Foundations of User Experience (UX) Design",
+      "issuer": "Google · Coursera"
+    }
   ],
   "contact": {
-    "lines": ["let's make", "something worth", "noticing."],
+    "lines": [
+      "let's make",
+      "something worth",
+      "noticing."
+    ],
     "sub": "Hiring for a design role, or need a website or campaign built? My inbox is open."
-  }
+  },
+  "workCategories": [
+    {
+      "id": "statics",
+      "label": "Campaign statics"
+    },
+    {
+      "id": "ui",
+      "label": "UI / UX"
+    },
+    {
+      "id": "aplus",
+      "label": "A+ content"
+    },
+    {
+      "id": "ai",
+      "label": "AI creatives"
+    },
+    {
+      "id": "motion",
+      "label": "Motion"
+    }
+  ],
+  "work": [
+    {
+      "cat": "statics",
+      "title": "Winter Carnival",
+      "note": "Monte Carlo · website banners",
+      "kind": "image",
+      "thumb": "assets/work/statics/winter-carnival-t.webp",
+      "full": "assets/work/statics/winter-carnival.webp",
+      "w": 760,
+      "h": 608
+    },
+    {
+      "cat": "statics",
+      "title": "The Legacy",
+      "note": "Footwear · category banners",
+      "kind": "image",
+      "thumb": "assets/work/statics/the-legacy-t.webp",
+      "full": "assets/work/statics/the-legacy.webp",
+      "w": 760,
+      "h": 528
+    },
+    {
+      "cat": "statics",
+      "title": "Exciting Offers",
+      "note": "Monte Carlo · campaign set",
+      "kind": "image",
+      "thumb": "assets/work/statics/exciting-offers-t.webp",
+      "full": "assets/work/statics/exciting-offers.webp",
+      "w": 760,
+      "h": 571
+    },
+    {
+      "cat": "statics",
+      "title": "Monte Carlo Home Luxury",
+      "note": "Home furnishing · banners",
+      "kind": "image",
+      "thumb": "assets/work/statics/monte-carlo-home-luxury-t.webp",
+      "full": "assets/work/statics/monte-carlo-home-luxury.webp",
+      "w": 760,
+      "h": 877
+    },
+    {
+      "cat": "statics",
+      "title": "Winter's Here",
+      "note": "Monte Carlo · campaign set",
+      "kind": "image",
+      "thumb": "assets/work/statics/winter-s-here-t.webp",
+      "full": "assets/work/statics/winter-s-here.webp",
+      "w": 760,
+      "h": 497
+    },
+    {
+      "cat": "statics",
+      "title": "Fashion Is In The Air",
+      "note": "Monte Carlo · sale campaign",
+      "kind": "image",
+      "thumb": "assets/work/statics/fashion-is-in-the-air-t.webp",
+      "full": "assets/work/statics/fashion-is-in-the-air.webp",
+      "w": 760,
+      "h": 475
+    },
+    {
+      "cat": "statics",
+      "title": "Never Drop It",
+      "note": "T-shirt campaign · banners",
+      "kind": "image",
+      "thumb": "assets/work/statics/never-drop-it-t.webp",
+      "full": "assets/work/statics/never-drop-it.webp",
+      "w": 760,
+      "h": 448
+    },
+    {
+      "cat": "statics",
+      "title": "Step Into Versatility",
+      "note": "Footwear · campaign set",
+      "kind": "image",
+      "thumb": "assets/work/statics/step-into-versatility-t.webp",
+      "full": "assets/work/statics/step-into-versatility.webp",
+      "w": 760,
+      "h": 554
+    },
+    {
+      "cat": "statics",
+      "title": "Move Your Way",
+      "note": "Activewear · banners",
+      "kind": "image",
+      "thumb": "assets/work/statics/move-your-way-t.webp",
+      "full": "assets/work/statics/move-your-way.webp",
+      "w": 760,
+      "h": 518
+    },
+    {
+      "cat": "statics",
+      "title": "Made For Little Adventures",
+      "note": "Kidswear · campaign set",
+      "kind": "image",
+      "thumb": "assets/work/statics/made-for-little-adventures-t.webp",
+      "full": "assets/work/statics/made-for-little-adventures.webp",
+      "w": 760,
+      "h": 515
+    },
+    {
+      "cat": "statics",
+      "title": "Summer Vibes",
+      "note": "Summer sale · banners",
+      "kind": "image",
+      "thumb": "assets/work/statics/summer-vibes-t.webp",
+      "full": "assets/work/statics/summer-vibes.webp",
+      "w": 760,
+      "h": 291
+    },
+    {
+      "cat": "ui",
+      "title": "It's The Way You Make Me Feel",
+      "note": "Monte Carlo app · screen",
+      "kind": "image",
+      "thumb": "assets/work/ui/it-s-the-way-you-make-me-feel-t.webp",
+      "full": "assets/work/ui/it-s-the-way-you-make-me-feel.webp",
+      "w": 684,
+      "h": 1216
+    },
+    {
+      "cat": "ui",
+      "title": "Exclusive Access",
+      "note": "Monte Carlo app · screen",
+      "kind": "image",
+      "thumb": "assets/work/ui/exclusive-access-t.webp",
+      "full": "assets/work/ui/exclusive-access.webp",
+      "w": 684,
+      "h": 1216
+    },
+    {
+      "cat": "ui",
+      "title": "Navigate Effortlessly",
+      "note": "Monte Carlo app · screen",
+      "kind": "image",
+      "thumb": "assets/work/ui/navigate-effortlessly-t.webp",
+      "full": "assets/work/ui/navigate-effortlessly.webp",
+      "w": 684,
+      "h": 1216
+    },
+    {
+      "cat": "ui",
+      "title": "Quick Search And Shop",
+      "note": "Monte Carlo app · screen",
+      "kind": "image",
+      "thumb": "assets/work/ui/quick-search-and-shop-t.webp",
+      "full": "assets/work/ui/quick-search-and-shop.webp",
+      "w": 684,
+      "h": 1216
+    },
+    {
+      "cat": "ui",
+      "title": "Shop The Look",
+      "note": "Monte Carlo app · screen",
+      "kind": "image",
+      "thumb": "assets/work/ui/shop-the-look-t.webp",
+      "full": "assets/work/ui/shop-the-look.webp",
+      "w": 684,
+      "h": 1216
+    },
+    {
+      "cat": "ui",
+      "title": "Build Your Dream Home",
+      "note": "Monte Carlo app · screen",
+      "kind": "image",
+      "thumb": "assets/work/ui/build-your-dream-home-t.webp",
+      "full": "assets/work/ui/build-your-dream-home.webp",
+      "w": 684,
+      "h": 1216
+    },
+    {
+      "cat": "ui",
+      "title": "Sales & Workforce Management App",
+      "note": "Super App · product showcase",
+      "kind": "image",
+      "thumb": "assets/work/ui/sales-workforce-management-app-t.webp",
+      "full": "assets/work/ui/sales-workforce-management-app.webp",
+      "w": 760,
+      "h": 428
+    },
+    {
+      "cat": "ui",
+      "title": "Empowering Field Teams",
+      "note": "Super App · product showcase",
+      "kind": "image",
+      "thumb": "assets/work/ui/empowering-field-teams-t.webp",
+      "full": "assets/work/ui/empowering-field-teams.webp",
+      "w": 760,
+      "h": 428
+    },
+    {
+      "cat": "ui",
+      "title": "One Ecosystem, End To End",
+      "note": "Super App · product showcase",
+      "kind": "image",
+      "thumb": "assets/work/ui/one-ecosystem-end-to-end-t.webp",
+      "full": "assets/work/ui/one-ecosystem-end-to-end.webp",
+      "w": 760,
+      "h": 428
+    },
+    {
+      "cat": "ui",
+      "title": "Personalised Dashboards",
+      "note": "Super App · product showcase",
+      "kind": "image",
+      "thumb": "assets/work/ui/personalised-dashboards-t.webp",
+      "full": "assets/work/ui/personalised-dashboards.webp",
+      "w": 760,
+      "h": 428
+    },
+    {
+      "cat": "ui",
+      "title": "Complete App Screens",
+      "note": "Super App · product showcase",
+      "kind": "image",
+      "thumb": "assets/work/ui/complete-app-screens-t.webp",
+      "full": "assets/work/ui/complete-app-screens.webp",
+      "w": 760,
+      "h": 428
+    },
+    {
+      "cat": "ui",
+      "title": "Super App Home Dashboard",
+      "note": "Mobile dashboard · full flow",
+      "kind": "page",
+      "thumb": "assets/work/ui/super-app-home-dashboard-t.webp",
+      "full": "assets/work/ui/super-app-home-dashboard.webp",
+      "w": 720,
+      "h": 900,
+      "frame": "mobile"
+    },
+    {
+      "cat": "ui",
+      "title": "Hug Home Page",
+      "note": "E-commerce website · desktop",
+      "kind": "page",
+      "thumb": "assets/work/ui/hug-home-page-t.webp",
+      "full": "assets/work/ui/hug-home-page.webp",
+      "w": 760,
+      "h": 950
+    },
+    {
+      "cat": "ui",
+      "title": "Hug Product Page",
+      "note": "E-commerce website · desktop",
+      "kind": "page",
+      "thumb": "assets/work/ui/hug-product-page-t.webp",
+      "full": "assets/work/ui/hug-product-page.webp",
+      "w": 760,
+      "h": 950
+    },
+    {
+      "cat": "ui",
+      "title": "Loyalty Points Landing",
+      "note": "Monte Carlo web · desktop",
+      "kind": "page",
+      "thumb": "assets/work/ui/loyalty-points-landing-t.webp",
+      "full": "assets/work/ui/loyalty-points-landing.webp",
+      "w": 760,
+      "h": 950
+    },
+    {
+      "cat": "ui",
+      "title": "Loyalty Points Mobile",
+      "note": "Monte Carlo web · mobile",
+      "kind": "page",
+      "thumb": "assets/work/ui/loyalty-points-mobile-t.webp",
+      "full": "assets/work/ui/loyalty-points-mobile.webp",
+      "w": 720,
+      "h": 900,
+      "frame": "mobile"
+    },
+    {
+      "cat": "ui",
+      "title": "Monte Carlo Web: Men",
+      "note": "New website UI · mobile",
+      "kind": "page",
+      "thumb": "assets/work/ui/monte-carlo-web-men-t.webp",
+      "full": "assets/work/ui/monte-carlo-web-men.webp",
+      "w": 720,
+      "h": 900,
+      "frame": "mobile"
+    },
+    {
+      "cat": "ui",
+      "title": "Monte Carlo Web: Women",
+      "note": "New website UI · mobile",
+      "kind": "page",
+      "thumb": "assets/work/ui/monte-carlo-web-women-t.webp",
+      "full": "assets/work/ui/monte-carlo-web-women.webp",
+      "w": 720,
+      "h": 900,
+      "frame": "mobile"
+    },
+    {
+      "cat": "ui",
+      "title": "Monte Carlo Web: Product Page",
+      "note": "New website UI · mobile",
+      "kind": "page",
+      "thumb": "assets/work/ui/monte-carlo-web-product-page-t.webp",
+      "full": "assets/work/ui/monte-carlo-web-product-page.webp",
+      "w": 720,
+      "h": 900,
+      "frame": "mobile"
+    },
+    {
+      "cat": "aplus",
+      "title": "Heating Jacket A+ Page",
+      "note": "Full product detail page",
+      "kind": "page",
+      "thumb": "assets/work/aplus/heating-jacket-a-page-t.webp",
+      "full": "assets/work/aplus/heating-jacket-a-page.webp",
+      "w": 760,
+      "h": 950
+    },
+    {
+      "cat": "aplus",
+      "title": "Traveler Jacket A+ Page",
+      "note": "Full product detail page",
+      "kind": "page",
+      "thumb": "assets/work/aplus/traveler-jacket-a-page-t.webp",
+      "full": "assets/work/aplus/traveler-jacket-a-page.webp",
+      "w": 760,
+      "h": 950
+    },
+    {
+      "cat": "aplus",
+      "title": "Steal The Show",
+      "note": "Formal shoes · A+ module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/steal-the-show-t.webp",
+      "full": "assets/work/aplus/steal-the-show.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Lead The Boardrooms",
+      "note": "Formal shoes · A+ module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/lead-the-boardrooms-t.webp",
+      "full": "assets/work/aplus/lead-the-boardrooms.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Office Looks",
+      "note": "Loafers · A+ module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/office-looks-t.webp",
+      "full": "assets/work/aplus/office-looks.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Black, Sleek, Professional",
+      "note": "Formal shoes · A+ module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/black-sleek-professional-t.webp",
+      "full": "assets/work/aplus/black-sleek-professional.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Feel Like A Boss",
+      "note": "Brogues · A+ module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/feel-like-a-boss-t.webp",
+      "full": "assets/work/aplus/feel-like-a-boss.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Redefine Smart Casuals",
+      "note": "Chelsea boots · feature callouts",
+      "kind": "image",
+      "thumb": "assets/work/aplus/redefine-smart-casuals-t.webp",
+      "full": "assets/work/aplus/redefine-smart-casuals.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Where Comfort Meets Classic",
+      "note": "Footwear · ad creative",
+      "kind": "image",
+      "thumb": "assets/work/aplus/where-comfort-meets-classic-t.webp",
+      "full": "assets/work/aplus/where-comfort-meets-classic.webp",
+      "w": 760,
+      "h": 950
+    },
+    {
+      "cat": "aplus",
+      "title": "Step Into The Classic Side",
+      "note": "Footwear · ad creative",
+      "kind": "image",
+      "thumb": "assets/work/aplus/step-into-the-classic-side-t.webp",
+      "full": "assets/work/aplus/step-into-the-classic-side.webp",
+      "w": 760,
+      "h": 950
+    },
+    {
+      "cat": "aplus",
+      "title": "Introducing A New Realm",
+      "note": "Formal footwear · A+",
+      "kind": "image",
+      "thumb": "assets/work/aplus/introducing-a-new-realm-t.webp",
+      "full": "assets/work/aplus/introducing-a-new-realm.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Look Sharp, Stay Classy",
+      "note": "Formal footwear · A+",
+      "kind": "image",
+      "thumb": "assets/work/aplus/look-sharp-stay-classy-t.webp",
+      "full": "assets/work/aplus/look-sharp-stay-classy.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Formal Wear Collection",
+      "note": "Formal footwear · A+",
+      "kind": "image",
+      "thumb": "assets/work/aplus/formal-wear-collection-t.webp",
+      "full": "assets/work/aplus/formal-wear-collection.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Loafers With A Twist",
+      "note": "Loafers · A+",
+      "kind": "image",
+      "thumb": "assets/work/aplus/loafers-with-a-twist-t.webp",
+      "full": "assets/work/aplus/loafers-with-a-twist.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Men's Double-Buckle Sandals",
+      "note": "Sandals · A+",
+      "kind": "image",
+      "thumb": "assets/work/aplus/men-s-double-buckle-sandals-t.webp",
+      "full": "assets/work/aplus/men-s-double-buckle-sandals.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Clean Low-Profile Sole",
+      "note": "Sandals · feature module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/clean-low-profile-sole-t.webp",
+      "full": "assets/work/aplus/clean-low-profile-sole.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Built To Stand Strong",
+      "note": "Boots · A+",
+      "kind": "image",
+      "thumb": "assets/work/aplus/built-to-stand-strong-t.webp",
+      "full": "assets/work/aplus/built-to-stand-strong.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Premium Texture",
+      "note": "Boots · feature module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/premium-texture-t.webp",
+      "full": "assets/work/aplus/premium-texture.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "aplus",
+      "title": "Cushioned Comfort Insole",
+      "note": "Boots · feature module",
+      "kind": "image",
+      "thumb": "assets/work/aplus/cushioned-comfort-insole-t.webp",
+      "full": "assets/work/aplus/cushioned-comfort-insole.webp",
+      "w": 760,
+      "h": 470
+    },
+    {
+      "cat": "ai",
+      "title": "Winter Knits Campaign",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/winter-knits-campaign-t.webp",
+      "full": "assets/work/ai/winter-knits-campaign.webp",
+      "w": 760,
+      "h": 943
+    },
+    {
+      "cat": "ai",
+      "title": "Snow Day Edit",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/snow-day-edit-t.webp",
+      "full": "assets/work/ai/snow-day-edit.webp",
+      "w": 760,
+      "h": 943
+    },
+    {
+      "cat": "ai",
+      "title": "Lakeside Menswear",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/lakeside-menswear-t.webp",
+      "full": "assets/work/ai/lakeside-menswear.webp",
+      "w": 760,
+      "h": 322
+    },
+    {
+      "cat": "ai",
+      "title": "Red Polo, Beach Light",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/red-polo-beach-light-t.webp",
+      "full": "assets/work/ai/red-polo-beach-light.webp",
+      "w": 760,
+      "h": 424
+    },
+    {
+      "cat": "ai",
+      "title": "Resort Shirt Story",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/resort-shirt-story-t.webp",
+      "full": "assets/work/ai/resort-shirt-story.webp",
+      "w": 760,
+      "h": 424
+    },
+    {
+      "cat": "ai",
+      "title": "Bamboo Socks",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/bamboo-socks-t.webp",
+      "full": "assets/work/ai/bamboo-socks.webp",
+      "w": 760,
+      "h": 760
+    },
+    {
+      "cat": "ai",
+      "title": "Sports Socks",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/sports-socks-t.webp",
+      "full": "assets/work/ai/sports-socks.webp",
+      "w": 760,
+      "h": 760
+    },
+    {
+      "cat": "ai",
+      "title": "Bamboo Towel",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/bamboo-towel-t.webp",
+      "full": "assets/work/ai/bamboo-towel.webp",
+      "w": 760,
+      "h": 943
+    },
+    {
+      "cat": "ai",
+      "title": "Teal Bedding Suite",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/teal-bedding-suite-t.webp",
+      "full": "assets/work/ai/teal-bedding-suite.webp",
+      "w": 760,
+      "h": 567
+    },
+    {
+      "cat": "ai",
+      "title": "Gift Box Set",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/gift-box-set-t.webp",
+      "full": "assets/work/ai/gift-box-set.webp",
+      "w": 760,
+      "h": 612
+    },
+    {
+      "cat": "ai",
+      "title": "Beach Towel Stack",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/beach-towel-stack-t.webp",
+      "full": "assets/work/ai/beach-towel-stack.webp",
+      "w": 760,
+      "h": 322
+    },
+    {
+      "cat": "ai",
+      "title": "Colour Towel Edit",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/colour-towel-edit-t.webp",
+      "full": "assets/work/ai/colour-towel-edit.webp",
+      "w": 760,
+      "h": 322
+    },
+    {
+      "cat": "ai",
+      "title": "Formals In The Study",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/formals-in-the-study-t.webp",
+      "full": "assets/work/ai/formals-in-the-study.webp",
+      "w": 760,
+      "h": 943
+    },
+    {
+      "cat": "ai",
+      "title": "Café Menswear",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/caf-menswear-t.webp",
+      "full": "assets/work/ai/caf-menswear.webp",
+      "w": 760,
+      "h": 943
+    },
+    {
+      "cat": "ai",
+      "title": "Leather Chair Formals",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/leather-chair-formals-t.webp",
+      "full": "assets/work/ai/leather-chair-formals.webp",
+      "w": 760,
+      "h": 943
+    },
+    {
+      "cat": "ai",
+      "title": "Reversible Duvet",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/reversible-duvet-t.webp",
+      "full": "assets/work/ai/reversible-duvet.webp",
+      "w": 683,
+      "h": 1216
+    },
+    {
+      "cat": "ai",
+      "title": "Loafers On The Desk",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/loafers-on-the-desk-t.webp",
+      "full": "assets/work/ai/loafers-on-the-desk.webp",
+      "w": 760,
+      "h": 326
+    },
+    {
+      "cat": "ai",
+      "title": "Loafers In The Library",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/loafers-in-the-library-t.webp",
+      "full": "assets/work/ai/loafers-in-the-library.webp",
+      "w": 760,
+      "h": 322
+    },
+    {
+      "cat": "ai",
+      "title": "Biker Boots",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/biker-boots-t.webp",
+      "full": "assets/work/ai/biker-boots.webp",
+      "w": 760,
+      "h": 322
+    },
+    {
+      "cat": "ai",
+      "title": "Chelsea Boots, Desert",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/chelsea-boots-desert-t.webp",
+      "full": "assets/work/ai/chelsea-boots-desert.webp",
+      "w": 760,
+      "h": 326
+    },
+    {
+      "cat": "ai",
+      "title": "Glow Portrait",
+      "note": "AI-generated product visual",
+      "kind": "image",
+      "thumb": "assets/work/ai/glow-portrait-t.webp",
+      "full": "assets/work/ai/glow-portrait.webp",
+      "w": 760,
+      "h": 322
+    },
+    {
+      "cat": "motion",
+      "title": "AI Footwear Film",
+      "note": "Monte Carlo · reel",
+      "kind": "video",
+      "thumb": "assets/video/ai-footwear.jpg",
+      "src": "assets/video/ai-footwear.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Footwear Ad",
+      "note": "Monte Carlo · reel",
+      "kind": "video",
+      "thumb": "assets/video/footwear-ad.jpg",
+      "src": "assets/video/footwear-ad.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Raksha Bandhan",
+      "note": "Monte Carlo · reel",
+      "kind": "video",
+      "thumb": "assets/video/rakhi.jpg",
+      "src": "assets/video/rakhi.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Menswear Edit",
+      "note": "Campaign film · reel",
+      "kind": "video",
+      "thumb": "assets/video/menswear.jpg",
+      "src": "assets/video/menswear.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Coming Soon Teaser",
+      "note": "Reverse Style · reel",
+      "kind": "video",
+      "thumb": "assets/video/reverse-teaser.jpg",
+      "src": "assets/video/reverse-teaser.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Republic Day: Illuminated India",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/republic-day-illuminated-india.webp",
+      "src": "assets/work/motion/republic-day-illuminated-india.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Tricolour In Motion",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/tricolour-in-motion.webp",
+      "src": "assets/work/motion/tricolour-in-motion.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Monte Carlo Emblem Film",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/monte-carlo-emblem-film.webp",
+      "src": "assets/work/motion/monte-carlo-emblem-film.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Winter Collection: Penguin March",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/winter-collection-penguin-march.webp",
+      "src": "assets/work/motion/winter-collection-penguin-march.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Above The Clouds",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/above-the-clouds.webp",
+      "src": "assets/work/motion/above-the-clouds.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Lohri: Monte Carlo Home",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/lohri-monte-carlo-home.webp",
+      "src": "assets/work/motion/lohri-monte-carlo-home.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Christmas 2025: The Window",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/christmas-2025-the-window.webp",
+      "src": "assets/work/motion/christmas-2025-the-window.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Christmas 2025: In Warmth & Care",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/christmas-2025-in-warmth-care.webp",
+      "src": "assets/work/motion/christmas-2025-in-warmth-care.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "New Year In London",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/new-year-in-london.webp",
+      "src": "assets/work/motion/new-year-in-london.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Teddy Day",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/teddy-day.webp",
+      "src": "assets/work/motion/teddy-day.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Guru Nanak Jayanti: Rock.it",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/guru-nanak-jayanti-rock-it.webp",
+      "src": "assets/work/motion/guru-nanak-jayanti-rock-it.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Christmas 2025: Rock.it",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/christmas-2025-rock-it.webp",
+      "src": "assets/work/motion/christmas-2025-rock-it.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "New-Age Fashion: Rock.it",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/new-age-fashion-rock-it.webp",
+      "src": "assets/work/motion/new-age-fashion-rock-it.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Pop-Up Store Drop (CGI)",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/pop-up-store-drop-cgi.webp",
+      "src": "assets/work/motion/pop-up-store-drop-cgi.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Airlifted Store (CGI)",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/airlifted-store-cgi.webp",
+      "src": "assets/work/motion/airlifted-store-cgi.mp4",
+      "w": 540,
+      "h": 960
+    },
+    {
+      "cat": "motion",
+      "title": "Activewear: Levitation",
+      "note": "Brand film · reel",
+      "kind": "video",
+      "thumb": "assets/work/motion/activewear-levitation.webp",
+      "src": "assets/work/motion/activewear-levitation.mp4",
+      "w": 540,
+      "h": 960
+    }
+  ]
 }
