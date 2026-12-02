@@ -558,3 +558,16 @@ html.lb-open, html.lb-open body { overflow: hidden; }
   .wk-viewall { font-size: 10px; letter-spacing: .14em; }
 }
 .work-grid.is-grouped .wk-cap small { display: none; }
+
+
+/* ---------- fixes: hidden buttons stay hidden; <button>s never get the browser's white default ---------- */
+[hidden] { display: none !important; }
+button.btn { font-family: inherit; cursor: pointer; -webkit-appearance: none; appearance: none; }
+.btn-ghost { background: transparent; }
+.btn-ghost:hover { background: rgba(244, 241, 234, .06); }
+
+/* ---------- CV download under the portfolio ---------- */
+.work-cv { margin-top: 70px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
+.work-cv p { font-family: var(--serif); font-style: italic; font-size: clamp(22px, 2.6vw, 34px); color: var(--ink); }
+.work-cv-view { font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); transition: color .3s; }
+.work-cv-view:hover { color: var(--gold); }

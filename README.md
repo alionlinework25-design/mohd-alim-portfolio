@@ -9,7 +9,7 @@ index.html              the site
 assets/css/style.css    all styles (tokens at the top)
 assets/js/main.js       renders content + all animation
 assets/img/             logo, favicon, social share image
-assets/Mohd_Alim_Resume.pdf
+assets/Mohd_Alim_Resume_2026.pdf
 data/content.json       ALL the text on the site lives here
 admin/                  the dashboard (index.html, admin.css, admin.js)
 netlify.toml            hosting config

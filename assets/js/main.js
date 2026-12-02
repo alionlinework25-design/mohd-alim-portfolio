@@ -66,7 +66,7 @@
     }
 
     // resume links
-    $$('#navResume, #heroResume').forEach(a => { a.href = p.resume || '#'; });
+    $$('#navResume, #heroResume, #workCv, #workCvView').forEach(a => { a.href = p.resume || '#'; });
 
     // hero
     const h = c.hero || {};
